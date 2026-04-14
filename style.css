@@ -1,0 +1,82 @@
+.head {
+    font-size: 50px;
+    color: #b60189;
+    text-align: center;
+    font-weight: bold;
+}
+.body {
+    background-color: #f0d5e9;
+    font-family: Arial, sans-serif;
+}
+
+.division {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+.git {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid;
+    border-radius: 25px;
+    background-color: #b804af; 
+    margin-bottom: 10px;
+    justify-content: center;
+    text-align: center;
+}
+
+.git:hover {
+    background-color: #e7b4da;
+    color: #b804af;
+    border-color: #b804af;
+}
+.paragraph {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333;
+    text-align: center;
+    margin: 20px;
+    text-wrap: flex;
+    flex-wrap: wrap;
+}
+.heading {
+    font-size: 32px;
+    color: #91038a;
+    text-align: center;
+   
+}
+
+.image {
+    display: block;
+    margin: 0 auto;
+   width: 150px;
+    height: auto;
+}
+.list {
+    list-style-type: disc;
+    padding-left: 20px;
+    justify-content: center;
+    font-size: 22px;
+}
+.link {
+    color: #ffffff;
+    text-decoration: none;
+    text-wrap: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid;
+    border-radius: 25px;
+    background-color: #f362ec; 
+    margin-bottom: 10px;
+    justify-content: center;
+}
+.link:hover {
+    background-color: #e7b4da;
+    color: #b804af;
+    border-color: #b804af;
+}
